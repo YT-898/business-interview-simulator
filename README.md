@@ -50,7 +50,7 @@ npx skills add YT-898/business-interview-simulator
 Or copy the skill folder into your tool's skills directory, for example `~/.codex/skills/`, `.github/skills/`, or `~/.gemini/skills/`.
 
 ### Any chat AI without skill support
-Paste `SKILL.md` and the three files in `references/` into the chat (or into a custom GPT / Gem's instructions) and say "start". You'll get the plain-text menu instead of the clickable form, and without a code tool it sticks to the pre-verified question bank for numeric questions.
+Paste `SKILL.md` and all the files in `references/` into the chat (or into a custom GPT / Gem's instructions) and say "start". You'll get the plain-text menu instead of the clickable form, and without a code tool it sticks to the pre-verified question bank for numeric questions.
 
 ## Works best with
 - **Code execution**: verifies maths and runs your SQL / pandas for real

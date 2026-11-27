@@ -50,7 +50,7 @@ npx skills add YT-898/business-interview-simulator
 或直接把 skill 文件夹拷贝到工具的 skills 目录，例如 `~/.codex/skills/`、`.github/skills/`、`~/.gemini/skills/`。
 
 ### 不支持 skill 的聊天 AI
-把 `SKILL.md` 和 `references/` 里的三个文件贴进对话（或放进自定义 GPT / Gem 的指令），然后说「开始」。会改用文本菜单，没有 code 工具时，数字题只会用已经验证过的题库。
+把 `SKILL.md` 和 `references/` 里的所有文件贴进对话（或放进自定义 GPT / Gem 的指令），然后说「开始」。会改用文本菜单，没有 code 工具时，数字题只会用已经验证过的题库。
 
 ## 搭配这些功能效果最好
 - **Code execution**：验算答案，真的运行你写的 SQL / pandas

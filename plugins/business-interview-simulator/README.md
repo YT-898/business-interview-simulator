@@ -15,8 +15,9 @@ Setup and the debrief are in your own language. The interview itself runs in Eng
 ## What it runs and sends
 
 - No network calls, no external services, no data collection. Everything stays in your conversation.
-- When a code tool is available, Claude checks maths answers with code. For SQL rounds it can run `scripts/seed_practice_db.py`, which builds a small local SQLite practice database with fixed, fictional data.
-- The setup and firm forms in `assets/` are static HTML shown inside the chat.
+- When a code tool is available, Claude checks maths answers with code. For SQL rounds it loads a small fictional dataset from `references/practice-db.md` into a temporary SQLite database.
+- The setup and firm forms (HTML kept in `references/setup-form.md` and `references/firm-form.md`) are shown inside the chat. They only send your choices back to the conversation.
+- The plugin contains only Markdown, JSON and images: no scripts or executables.
 
 ## License
 

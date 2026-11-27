@@ -1,3 +1,8 @@
+# Firm form (Form 2)
+
+Used in step 1a of `SKILL.md` when the Company field is `(none)`. It is a no-script elicitation form: fill in one pill per firm for the chosen role from `role-profiles.md`, plus `Top-firm blend` and `Other`, translate the visible labels, then pass the HTML in the code block below as the widget code.
+
+```html
 <h2 class="sr-only">Mock interview setup, step 2: company</h2>
 <form class="elicit">
   <div class="elicit-header">
@@ -20,3 +25,4 @@
     <button type="button" class="elicit-submit">Start interview</button>
   </div>
 </form>
+```

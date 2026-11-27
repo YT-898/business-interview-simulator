@@ -12,8 +12,8 @@ Supporting files (read them when the session needs them):
 - `references/role-profiles.md`: 16 roles × 10 firms, reported processes, firm differences, question banks
 - `references/stages-and-input.md`: what each stage means per role; how each question type is answered in real life
 - `references/engines.md`: how to run each stage type: tests, probability, market making, SQL, video, live rounds, cases, group exercise, STAR, product case, brand case, sales role-play, assessment-centre exercises
-- `assets/setup-form.html`, `assets/firm-form.html`: clickable setup forms
-- `scripts/seed_practice_db.py`: deterministic SQLite database for the data round
+- `references/setup-form.md`, `references/firm-form.md`: HTML for the clickable setup forms
+- `references/practice-db.md`: fixed, fictional SQL data for the data round
 
 ## 0. Ground rules (always on)
 
@@ -32,10 +32,10 @@ Supporting files (read them when the session needs them):
 
 If the user's first message already names role, firm and stage ("JPM private bank superday"), skip to 1d.
 
-**1a. Clickable form (if the host can render HTML widgets with scripts, e.g. Claude's Visualizer `show_widget`).** Render `assets/setup-form.html`. Translate every **visible** label, subtitle, placeholder and error message into the user's language; keep every `data-v` value and the submitted line in English so parsing stays stable. It submits one line through `sendPrompt`:
+**1a. Clickable form (if the host can render HTML widgets with scripts, e.g. Claude's Visualizer `show_widget`).** Render the HTML in `references/setup-form.md`. Translate every **visible** label, subtitle, placeholder and error message into the user's language; keep every `data-v` value and the submitted line in English so parsing stays stable. It submits one line through `sendPrompt`:
 `Mock interview setup — Role: … · Company: … · Stage: … · Answer mode: … · Minutes: …`
 - **Company filled in** → skip the firm form. If it is one of the role's 10 firms in `references/role-profiles.md`, use that profile; otherwise run 2 to 4 web searches on that firm's process and questions for this role and build a short profile in the same shape. If the firm doesn't usually hire for that role, say so in one line and run the closest real process.
-- **Company is `(none)`** → render `assets/firm-form.html` (a no-script elicitation form) with one pill per firm for that role, `Top-firm blend` first and `Other` last; translate visible text the same way. If skipped, use Top-firm blend.
+- **Company is `(none)`** → render the HTML in `references/firm-form.md` (a no-script elicitation form) with one pill per firm for that role, `Top-firm blend` first and `Other` last; translate visible text the same way. If skipped, use Top-firm blend.
 - **Role typed by the user** (not in the list) → run 2 to 4 web searches on that role at top firms, build a profile shaped like the others, continue.
 - **Skipped** → defaults: Top-firm blend, First round, "Match real interview", 30 minutes; ask only for the role, in one short line.
 

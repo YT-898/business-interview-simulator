@@ -32,9 +32,9 @@ Steps: **Restate → Model → Compute → Sanity check → Answer → Extension
 Steps: **Fair value → Quote → Respond to trades → Update on information → Settle and review PnL**. Underlyings (verified): sum of three dice (mean 10.5, sd ≈ 2.96); red cards in the top 10 of a deck (mean 5, sd ≈ 1.43); max of two dice (≈ 4.47); sum of 4 cards from a 1-to-10 forty-card deck (mean 22, sd ≈ 5.52). Trade against bad quotes, reveal information step by step, recompute conditional EV with code each time, 4 to 6 exchanges. Probe size once: "I want ten lots, does your market change?"
 
 ## 3D. Data round: SQL and Python
-Steps: **Clarify → Plan → Write → Run → Edge cases → Explain**. Build the database with this script, show only the schema, run the candidate's code for real. Grade standard SQL. If the candidate names a dialect they must use (Oracle, MySQL, SQL Server, PostgreSQL), flag anything that would fail there, e.g. `LIMIT` in Oracle (use `FETCH FIRST n ROWS ONLY`) or column aliases in `HAVING`.
+Steps: **Clarify → Plan → Write → Run → Edge cases → Explain**. Build the database from `references/practice-db.md`, show only the schema, run the candidate's code for real. Grade standard SQL. If the candidate names a dialect they must use (Oracle, MySQL, SQL Server, PostgreSQL), flag anything that would fail there, e.g. `LIMIT` in Oracle (use `FETCH FIRST n ROWS ONLY`) or column aliases in `HAVING`.
 
-Run `scripts/seed_practice_db.py` (in this skill folder) to build the SQLite database; it is deterministic, so the reference results below always match.
+Load the SQL in `references/practice-db.md` into SQLite; the data is fixed, so the reference results below always match.
 
 | # | Task | Reference result | Edge case to probe |
 |---|---|---|---|

@@ -1,3 +1,8 @@
+# Setup form (Form 1)
+
+Used in step 1a of `SKILL.md`. If the host can render HTML widgets with scripts (for example Claude's Visualizer `show_widget`), pass the HTML in the code block below as the widget code, translating the visible labels to the user's language first. It only calls `sendPrompt` with the user's choices; it makes no network requests.
+
+```html
 <h2 class="sr-only">Mock interview setup: role, company, stage, answer mode and length</h2>
 <style>
 .mi-wrap{background:var(--surface-2);border:0.5px solid var(--border);border-radius:12px;padding:1rem 1.25rem;margin:0.5rem 0}
@@ -108,3 +113,4 @@
   document.getElementById('mi-skip').addEventListener('click',function(){sendPrompt('Mock interview setup — (Skipped the form, use defaults)')});
 })();
 </script>
+```
