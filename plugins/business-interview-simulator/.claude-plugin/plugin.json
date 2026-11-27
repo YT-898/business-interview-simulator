@@ -1,0 +1,11 @@
+{
+  "name": "business-interview-simulator",
+  "description": "Mock interviews for consulting, marketing, product, banking, audit, sales, operations, HR, analyst, trading and management trainee roles, with scored debriefs",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": {
+    "name": "YOUR-NAME",
+    "url": "https://github.com/YT-898"
+  },
+  "repository": "https://github.com/YT-898/business-interview-simulator"
+}

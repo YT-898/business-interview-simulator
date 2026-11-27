@@ -1,0 +1,14 @@
+{
+  "name": "business-interview-simulator",
+  "description": "Business Interview Simulator: AI mock interviews for business careers, modelled on top-firm processes",
+  "owner": {
+    "name": "YT-898"
+  },
+  "plugins": [
+    {
+      "name": "business-interview-simulator",
+      "source": "./plugins/business-interview-simulator",
+      "description": "Mock interviews for consulting, marketing, product, banking, audit, sales, operations, HR, analyst, trading and management trainee roles, with scored debriefs"
+    }
+  ]
+}
