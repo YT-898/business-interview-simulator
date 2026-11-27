@@ -67,10 +67,6 @@ npx skills add YT-898/business-interview-simulator
 
 公司流程很快就會過時，歡迎發 PR 更新 `references/role-profiles.md`：請附日期和來源連結，用自己的話改寫，不要直接複製。有數字答案的題目，請附一段能證明答案的計算或 script。
 
-## 致謝
-
-評分設計（步驟框架、三階 hint、附證據的分數級距）參考自 [CodeTrial](https://github.com/sysprog21/codetrial)（MIT），沒有複製任何 code。
-
 ## 授權
 
 [MIT](LICENSE)
